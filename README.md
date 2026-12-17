@@ -1,6 +1,6 @@
-### Hi, I'm Emily 👋
+### Hi, I'm Emily Lin (林雨錡) 👋
 
-Master's student in statistics, working on **high-dimensional inference with measurement error**
+M.S. student, Department of Statistics, **National Chengchi University (NCCU, 政大統計所)**, working on **high-dimensional inference with measurement error**
 and **quantitative research**.
 
 **Research**
