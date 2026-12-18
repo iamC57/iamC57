@@ -1,5 +1,7 @@
 ### Hi, I'm Yu-Chi Lin (林雨錡) 
 
+[LinkedIn](https://www.linkedin.com/in/yu-chi-lin-stats)
+
 M.S. student, Department of Statistics, **National Chengchi University (NCCU, 政大統計所)**, working on **high-dimensional inference with measurement error**
 and **quantitative research**.
 
